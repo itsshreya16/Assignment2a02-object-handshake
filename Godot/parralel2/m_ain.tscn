@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://de3x8q8s1w8ih"]
+
+[ext_resource type="Script" path="res://caller.gd" id="1_rc1cg"]
+[ext_resource type="Script" path="res://receiver.gd" id="2_mk8uh"]
+
+[node name="MAin" type="Node3D"]
+
+[node name="Caller" type="Node3D" parent="."]
+script = ExtResource("1_rc1cg")
+
+[node name="Receiver" type="Node3D" parent="Caller"]
+script = ExtResource("2_mk8uh")
